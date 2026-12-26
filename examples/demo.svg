@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 320" role="img" aria-label="사람 골격">
+<rect width="256" height="320" fill="#1d2b3a"/>
+<line x1="128.0" y1="50.0" x2="135.0" y2="43.0" stroke="#f4f1de" stroke-width="5" stroke-linecap="round"/>
+<line x1="128.0" y1="50.0" x2="121.0" y2="43.0" stroke="#f4f1de" stroke-width="5" stroke-linecap="round"/>
+<line x1="135.0" y1="43.0" x2="145.0" y2="48.0" stroke="#ff9f1c" stroke-width="5" stroke-linecap="round"/>
+<line x1="121.0" y1="43.0" x2="111.0" y2="48.0" stroke="#2ec4b6" stroke-width="5" stroke-linecap="round"/>
+<line x1="158.0" y1="92.0" x2="98.0" y2="92.0" stroke="#f4f1de" stroke-width="5" stroke-linecap="round"/>
+<line x1="158.0" y1="92.0" x2="187.0" y2="62.0" stroke="#ff9f1c" stroke-width="5" stroke-linecap="round"/>
+<line x1="187.0" y1="62.0" x2="201.0" y2="22.0" stroke="#ff9f1c" stroke-width="5" stroke-linecap="round"/>
+<line x1="98.0" y1="92.0" x2="80.0" y2="134.0" stroke="#2ec4b6" stroke-width="5" stroke-linecap="round"/>
+<line x1="80.0" y1="134.0" x2="74.0" y2="173.0" stroke="#2ec4b6" stroke-width="5" stroke-linecap="round"/>
+<line x1="158.0" y1="92.0" x2="148.0" y2="178.0" stroke="#ff9f1c" stroke-width="5" stroke-linecap="round"/>
+<line x1="98.0" y1="92.0" x2="108.0" y2="178.0" stroke="#2ec4b6" stroke-width="5" stroke-linecap="round"/>
+<line x1="148.0" y1="178.0" x2="108.0" y2="178.0" stroke="#f4f1de" stroke-width="5" stroke-linecap="round"/>
+<line x1="148.0" y1="178.0" x2="154.0" y2="236.0" stroke="#ff9f1c" stroke-width="5" stroke-linecap="round"/>
+<line x1="154.0" y1="236.0" x2="158.0" y2="294.0" stroke="#ff9f1c" stroke-width="5" stroke-linecap="round"/>
+<line x1="108.0" y1="178.0" x2="100.0" y2="235.0" stroke="#2ec4b6" stroke-width="5" stroke-linecap="round"/>
+<line x1="100.0" y1="235.0" x2="84.0" y2="291.0" stroke="#2ec4b6" stroke-width="5" stroke-linecap="round"/>
+<circle cx="128.0" cy="50.0" r="5" fill="#f4f1de" stroke="#1d2b3a" stroke-width="2"><title>코 0.97</title></circle>
+<circle cx="135.0" cy="43.0" r="5" fill="#ff9f1c" stroke="#1d2b3a" stroke-width="2"><title>왼눈 0.98</title></circle>
+<circle cx="121.0" cy="43.0" r="5" fill="#2ec4b6" stroke="#1d2b3a" stroke-width="2"><title>오른눈 0.98</title></circle>
+<circle cx="145.0" cy="48.0" r="5" fill="#ff9f1c" stroke="#1d2b3a" stroke-width="2"><title>왼귀 0.99</title></circle>
+<circle cx="111.0" cy="48.0" r="5" fill="#2ec4b6" stroke="#1d2b3a" stroke-width="2"><title>오른귀 0.99</title></circle>
+<circle cx="158.0" cy="92.0" r="5" fill="#ff9f1c" stroke="#1d2b3a" stroke-width="2"><title>왼어깨 0.97</title></circle>
+<circle cx="98.0" cy="92.0" r="5" fill="#2ec4b6" stroke="#1d2b3a" stroke-width="2"><title>오른어깨 0.97</title></circle>
+<circle cx="187.0" cy="62.0" r="5" fill="#ff9f1c" stroke="#1d2b3a" stroke-width="2"><title>왼팔꿈치 0.96</title></circle>
+<circle cx="80.0" cy="134.0" r="5" fill="#2ec4b6" stroke="#1d2b3a" stroke-width="2"><title>오른팔꿈치 0.97</title></circle>
+<circle cx="201.0" cy="22.0" r="5" fill="#ff9f1c" stroke="#1d2b3a" stroke-width="2"><title>왼손목 0.96</title></circle>
+<circle cx="74.0" cy="173.0" r="5" fill="#2ec4b6" stroke="#1d2b3a" stroke-width="2"><title>오른손목 0.96</title></circle>
+<circle cx="148.0" cy="178.0" r="5" fill="#ff9f1c" stroke="#1d2b3a" stroke-width="2"><title>왼엉덩이 0.97</title></circle>
+<circle cx="108.0" cy="178.0" r="5" fill="#2ec4b6" stroke="#1d2b3a" stroke-width="2"><title>오른엉덩이 0.97</title></circle>
+<circle cx="154.0" cy="236.0" r="5" fill="#ff9f1c" stroke="#1d2b3a" stroke-width="2"><title>왼무릎 0.97</title></circle>
+<circle cx="100.0" cy="235.0" r="5" fill="#2ec4b6" stroke="#1d2b3a" stroke-width="2"><title>오른무릎 0.99</title></circle>
+<circle cx="158.0" cy="294.0" r="5" fill="#ff9f1c" stroke="#1d2b3a" stroke-width="2"><title>왼발목 0.94</title></circle>
+<circle cx="84.0" cy="291.0" r="5" fill="#2ec4b6" stroke="#1d2b3a" stroke-width="2"><title>오른발목 0.99</title></circle>
+</svg>
